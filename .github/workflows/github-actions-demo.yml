@@ -36,4 +36,4 @@ jobs:
         run: |
           flask --app app run --port 5000 &
           sleep 3
-          curl -f http://127.0.0
+          curl -f http://127.0.0.1:5000
