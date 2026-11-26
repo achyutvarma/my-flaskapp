@@ -34,6 +34,6 @@ jobs:
       # 5. Simulate deployment by starting Flask and testing the live URL
       - name: Test live Flask endpoint
         run: |
-          flask --app app run --port 80 &
+          flask --app app run --port 5000 &
           sleep 3
           curl -f http://127.0.0
